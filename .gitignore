@@ -1,0 +1,10 @@
+node_modules/
+work/
+output/
+android-template/build/
+android-template/app/build/
+android-template/.gradle/
+android-template/local.properties
+*.apk
+.DS_Store
+.env

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LuxiDev Apps Converter</title>
+  <meta name="description" content="Konversi website menjadi aplikasi Android WebView profesional. Support Android 5.1.1 hingga Android 14/15." />
+  <link rel="icon" type="image/png" href="/brand/logo-main.png" />
+  <link rel="apple-touch-icon" href="/brand/logo-main.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="bg3d" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="top">
+    <div class="brand">
+      <img src="/brand/logo-main.png" alt="LuxiDev" class="brand-logo" width="44" height="44" />
+      <div>
+        <div class="brand-name">LuxiDev <span>Apps Converter</span></div>
+        <div class="brand-sub mono">Web → Android WebView APK · SDK 22–34</div>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill">Android 5.1.1+</span>
+      <span class="pill">Splash + Audio</span>
+      <span class="pill">Cyber Blue</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero glass">
+      <p class="eyebrow mono">// luxidev · skye corporation</p>
+      <h1>Convert link menjadi <span class="grad">APK WebView</span> profesional</h1>
+      <p class="lead">Masukkan nama aplikasi, logo, dan URL website. Sistem membangun APK Android (min Android 5.1.1) dengan splash logo + musik, lalu membuka situs Anda.</p>
+    </section>
+
+    <section class="panel glass">
+      <form id="form" class="form">
+        <label class="field">
+          <span class="label mono">App Name</span>
+          <input id="appName" name="appName" type="text" placeholder="Contoh: Supaniga Portal" required maxlength="40" />
+        </label>
+
+        <label class="field">
+          <span class="label mono">Website URL</span>
+          <input id="url" name="url" type="url" placeholder="https://contoh.com" required />
+        </label>
+
+        <div class="row">
+          <label class="field file">
+            <span class="label mono">Logo App (launcher + brand)</span>
+            <input id="logo" name="logo" type="file" accept="image/png,image/jpeg,image/webp" />
+            <div class="file-ui">
+              <img id="logoPreview" class="preview" src="/brand/logo-main.png" alt="" />
+              <span>Pilih logo PNG/JPG</span>
+            </div>
+          </label>
+
+          <label class="field file">
+            <span class="label mono">Splash Logo (opsional)</span>
+            <input id="splashLogo" name="splashLogo" type="file" accept="image/png,image/jpeg,image/webp" />
+            <div class="file-ui">
+              <img id="splashPreview" class="preview" src="/brand/logo-splash.png" alt="" />
+              <span>Logo loading screen</span>
+            </div>
+          </label>
+        </div>
+
+        <label class="field file">
+          <span class="label mono">Musik Splash MP3 (opsional)</span>
+          <input id="music" name="music" type="file" accept="audio/mpeg,audio/mp3,audio/*" />
+          <div class="file-ui audio">
+            <span id="musicLabel">Default cyber chime · atau unggah MP3 sendiri</span>
+          </div>
+        </label>
+
+        <button class="btn" id="convertBtn" type="submit">
+          <span class="btn-glow"></span>
+          <span class="btn-text">CONVERT APK</span>
+        </button>
+        <p id="status" class="status mono" role="status"></p>
+      </form>
+    </section>
+
+    <section class="features">
+      <article class="feat glass">
+        <h3>Splash profesional</h3>
+        <p>Logo fade-in + musik. Setelah audio selesai, langsung masuk ke website target.</p>
+      </article>
+      <article class="feat glass">
+        <h3>WebView modern</h3>
+        <p>JavaScript, DOM storage, progress bar, dan dukungan cleartext/https.</p>
+      </article>
+      <article class="feat glass">
+        <h3>Rentang Android luas</h3>
+        <p>minSdk 22 (Android 5.1.1) hingga targetSdk 34 (Android 14/15-ready).</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot mono">LuxiDev Apps Converter · Skye Corporation</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
